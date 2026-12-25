@@ -20,6 +20,8 @@ class BuildPagesTest(unittest.TestCase):
         (self.root / "inte-universe-hub.html").write_text("<h1>Hub</h1>", encoding="utf-8")
         (self.root / "cloud-app").mkdir()
         (self.root / "cloud-app" / "index.html").write_text("<h1>Beta app</h1>", encoding="utf-8")
+        (self.root / "wallet-rails").mkdir()
+        (self.root / "wallet-rails" / "README.md").write_text("# Approval blueprint", encoding="utf-8")
         (self.root / "about.txt").write_text("static asset", encoding="utf-8")
         self.manifest = Path(self.tempdir.name) / "manifest.json"
         self.output = Path(self.tempdir.name) / "site"
@@ -47,6 +49,7 @@ class BuildPagesTest(unittest.TestCase):
         self.assertEqual("active", mode)
         self.assertEqual("<h1>Hub</h1>", (self.output / "inte-universe-hub.html").read_text(encoding="utf-8"))
         self.assertEqual("<h1>Beta app</h1>", (self.output / "cloud-app" / "index.html").read_text(encoding="utf-8"))
+        self.assertEqual("# Approval blueprint", (self.output / "wallet-rails" / "README.md").read_text(encoding="utf-8"))
         entrypoint = (self.output / "index.html").read_text(encoding="utf-8")
         self.assertIn("inte-universe-hub.html", entrypoint)
         self.assertIn("cloud-app/", entrypoint)
