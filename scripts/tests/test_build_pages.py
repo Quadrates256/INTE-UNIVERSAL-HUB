@@ -18,6 +18,8 @@ class BuildPagesTest(unittest.TestCase):
         self.root = Path(self.tempdir.name) / "source"
         self.root.mkdir()
         (self.root / "inte-universe-hub.html").write_text("<h1>Hub</h1>", encoding="utf-8")
+        (self.root / "cloud-app").mkdir()
+        (self.root / "cloud-app" / "index.html").write_text("<h1>Beta app</h1>", encoding="utf-8")
         (self.root / "about.txt").write_text("static asset", encoding="utf-8")
         self.manifest = Path(self.tempdir.name) / "manifest.json"
         self.output = Path(self.tempdir.name) / "site"
@@ -36,7 +38,7 @@ class BuildPagesTest(unittest.TestCase):
             encoding="utf-8",
         )
 
-    def test_active_build_preserves_static_payload_and_creates_entrypoint(self):
+    def test_active_build_preserves_static_payload_and_links_to_both_apps(self):
         self.write_manifest("active")
 
         with patch.object(build_pages, "ROOT", self.root):
@@ -44,7 +46,10 @@ class BuildPagesTest(unittest.TestCase):
 
         self.assertEqual("active", mode)
         self.assertEqual("<h1>Hub</h1>", (self.output / "inte-universe-hub.html").read_text(encoding="utf-8"))
-        self.assertIn("inte-universe-hub.html", (self.output / "index.html").read_text(encoding="utf-8"))
+        self.assertEqual("<h1>Beta app</h1>", (self.output / "cloud-app" / "index.html").read_text(encoding="utf-8"))
+        entrypoint = (self.output / "index.html").read_text(encoding="utf-8")
+        self.assertIn("inte-universe-hub.html", entrypoint)
+        self.assertIn("cloud-app/", entrypoint)
 
     def test_paused_build_publishes_only_the_maintenance_entrypoint(self):
         self.write_manifest("paused", "<script>alert(1)</script>")

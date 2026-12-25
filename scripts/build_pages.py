@@ -43,9 +43,16 @@ def build(manifest_path, output_path):
     (output / "index.html").write_text(
         "<!doctype html><html lang=\"en\"><meta charset=\"utf-8\">"
         "<meta name=\"viewport\" content=\"width=device-width,initial-scale=1\">"
-        "<meta http-equiv=\"refresh\" content=\"0;url=inte-universe-hub.html\">"
-        "<title>INTE UNIVERSAL HUB</title>"
-        "<p><a href=\"inte-universe-hub.html\">Open the INTE UNIVERSAL HUB</a></p>"
+        "<meta name=\"theme-color\" content=\"#08111f\">"
+        "<title>INTE UNIVERSAL CLOUD</title>"
+        "<style>body{margin:0;padding:4rem 1.25rem;background:#08111f;color:#eef4ff;"
+        "font:1rem system-ui,sans-serif}main{max-width:48rem;margin:auto}h1{font-size:clamp(2rem,8vw,4rem)}"
+        "a{display:inline-block;margin:.5rem .5rem .5rem 0;padding:1rem 1.25rem;border-radius:.6rem;"
+        "background:#162b43;color:#9ce2ff;text-decoration:none;font-weight:700}</style>"
+        "<main><p>INTE UNIVERSAL CLOUD</p><h1>Choose your beta experience</h1>"
+        "<p>The Cloud of Record remains the single source of configuration and status.</p>"
+        "<a href=\"inte-universe-hub.html\">Open the INTE UNIVERSAL HUB</a>"
+        "<a href=\"cloud-app/\">Open the Cloud + AIFMA beta app</a></main>"
         "</html>\n",
         encoding="utf-8",
     )

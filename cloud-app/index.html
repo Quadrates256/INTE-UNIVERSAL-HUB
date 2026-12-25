@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#08111f">
+    <meta name="description" content="INTE UNIVERSAL CLOUD, AIFMA, INTE UNIVERSAL HUB, and INTE MECCA BANK beta workspaces.">
+    <link rel="manifest" href="./manifest.webmanifest">
+    <link rel="icon" href="./icon.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="./icon-192.png">
+    <link rel="stylesheet" href="./styles.css">
+    <title>INTE UNIVERSAL CLOUD · Beta Workspaces</title>
+    <script type="module" src="./src/app.js"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="topbar">
+      <a class="brand" href="./" aria-label="INTE Cloud beta home">
+        <span class="brand-mark" aria-hidden="true">I</span>
+        <span>INTE <span class="muted">UNIVERSAL CLOUD</span></span>
+      </a>
+      <div class="top-actions">
+        <span id="connection-state" class="connection-state" role="status">Connecting to control plane</span>
+        <button id="install-button" class="button button-quiet" type="button" hidden>Install app</button>
+      </div>
+    </header>
+
+    <main id="main" class="layout">
+      <section class="hero">
+        <p class="eyebrow">CLOUD OF RECORD · CROSS-PLATFORM BETA</p>
+        <h1>One control plane.<br><span class="gradient-text">Every screen.</span></h1>
+        <p class="hero-copy">A single installable app with dedicated spaces for AIFMA, the INTE UNIVERSAL HUB, and INTE MECCA BANK. Configuration and live status come from the central Cloud-of-Record manifest; this app keeps no second copy.</p>
+        <div class="hero-actions">
+          <button id="refresh-button" class="button button-primary" type="button">Refresh status</button>
+          <button id="share-button" class="button button-quiet" type="button">Share beta</button>
+        </div>
+      </section>
+
+      <nav class="tabs" aria-label="Beta workspaces" role="tablist">
+        <button class="tab" id="tab-status" role="tab" aria-selected="true" aria-controls="panel-status" data-view="status">Cloud status</button>
+        <button class="tab" id="tab-aifma" role="tab" aria-selected="false" aria-controls="panel-aifma" data-view="aifma" tabindex="-1">AIFMA</button>
+        <button class="tab" id="tab-hub" role="tab" aria-selected="false" aria-controls="panel-hub" data-view="hub" tabindex="-1">Universal Hub</button>
+        <button class="tab" id="tab-mecca" role="tab" aria-selected="false" aria-controls="panel-mecca" data-view="mecca" tabindex="-1">Mecca Bank</button>
+        <button class="tab" id="tab-platforms" role="tab" aria-selected="false" aria-controls="panel-platforms" data-view="platforms" tabindex="-1">Platforms</button>
+      </nav>
+
+      <section id="panel-status" class="view" role="tabpanel" aria-labelledby="tab-status" data-panel="status">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">AUTHORITATIVE FLEET STATE</p>
+            <h2>Cloud status</h2>
+          </div>
+          <p id="last-updated" class="small muted">Awaiting manifest</p>
+        </div>
+        <div id="fleet-banner" class="fleet-banner" data-mode="unknown" role="status" aria-live="polite">
+          <span class="status-dot" aria-hidden="true"></span>
+          <div><strong id="fleet-mode">Loading control plane</strong><p id="fleet-message">The app is waiting for the canonical manifest.</p></div>
+        </div>
+        <div class="section-heading compact-heading">
+          <div><p class="eyebrow">FROM THE CLOUD MANIFEST</p><h3>Registered platforms</h3></div>
+        </div>
+        <div id="platform-list" class="card-grid" aria-live="polite">
+          <p class="empty-state">Loading registered platform status…</p>
+        </div>
+        <div class="section-heading compact-heading">
+          <div><p class="eyebrow">PROTOTYPE SERVICES</p><h3>Readiness only</h3></div>
+        </div>
+        <div id="service-list" class="service-grid" aria-live="polite">
+          <p class="empty-state">Loading service readiness…</p>
+        </div>
+        <p class="disclaimer">Service entries are status labels only. This beta does not provide financial services, balances, transactions, device telemetry, or live media monitoring.</p>
+      </section>
+
+      <section id="panel-aifma" class="view" role="tabpanel" aria-labelledby="tab-aifma" data-panel="aifma" hidden>
+        <div class="section-heading">
+          <div><p class="eyebrow">AIFMA · BETA WORKSPACE</p><h2>Intelligence, without a second brain.</h2></div>
+        </div>
+        <div class="feature-card">
+          <span class="feature-icon" aria-hidden="true">A</span>
+          <div>
+            <h3>AIFMA app surface</h3>
+            <p>This installable workspace is a responsive navigation and status shell. It makes no model/API calls and stores no credentials. Live AIFMA capabilities must be configured and authorized through the Cloud of Record before they appear here.</p>
+            <a class="text-link" href="https://github.com/Quadrates256/INTE-UNIVERSAL-CLOUD-OF-RECORD">Open the control plane <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+        <p class="notice"><strong>Source assets not bundled:</strong> the supplied AIFMA HTML is approximately 66 MB and needs a separate code, size, accessibility, and platform-compatibility review. Employee W-2/I-9 packets are excluded from this public app; keep personnel records in an approved, private HR system.</p>
+        <p class="disclaimer">AIFMA is in beta. No financial product, wallet, banking rail, or licensed service is offered by this workspace.</p>
+      </section>
+
+      <section id="panel-hub" class="view" role="tabpanel" aria-labelledby="tab-hub" data-panel="hub" hidden>
+        <div class="section-heading">
+          <div><p class="eyebrow">INTE UNIVERSAL HUB · BETA SPACE</p><h2>Your static-first front door.</h2></div>
+        </div>
+        <div class="feature-card">
+          <span class="feature-icon" aria-hidden="true">H</span>
+          <div>
+            <h3>INTE UNIVERSAL HUB</h3>
+            <p>The Hub remains independently usable when prototype services are unavailable. This workspace links to the existing Hub and its Roku developer-channel notes; it does not duplicate their configuration.</p>
+            <a class="text-link" href="../inte-universe-hub.html">Open the INTE UNIVERSAL HUB <span aria-hidden="true">↗</span></a>
+            <br>
+            <a class="text-link" href="../roku-beta/README.md">Roku developer beta notes <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+        <p class="disclaimer">The Roku channel is a sideloadable developer beta only; device validation, certification, and publication remain outstanding.</p>
+      </section>
+
+      <section id="panel-mecca" class="view" role="tabpanel" aria-labelledby="tab-mecca" data-panel="mecca" hidden>
+        <div class="section-heading">
+          <div><p class="eyebrow">INTE MECCA BANK · DESIGNATION-ONLY</p><h2>A concept space, not a bank.</h2></div>
+        </div>
+        <div class="feature-card">
+          <span class="feature-icon" aria-hidden="true">M</span>
+          <div>
+            <h3>INTE MECCA BANK prototype</h3>
+            <p>This space is limited to brand and informational placeholders. It has no account creation, deposits, payments, credit decisions, balances, transfers, or connection to licensed financial rails.</p>
+          </div>
+        </div>
+        <p class="notice"><strong>Not a financial institution or offer:</strong> no banking service is live. Any future financial functionality requires licensed providers, legal/compliance approval, security review, and an explicit owner release.</p>
+      </section>
+
+      <section id="panel-platforms" class="view" role="tabpanel" aria-labelledby="tab-platforms" data-panel="platforms" hidden>
+        <div class="section-heading">
+          <div><p class="eyebrow">DISTRIBUTION BOUNDARIES</p><h2>Platform readiness</h2></div>
+        </div>
+        <div class="readiness-list">
+          <article class="readiness-row"><span class="readiness-label">Web / desktop</span><div><strong>Installable PWA source</strong><p>Works as a responsive web app; offline mode covers only the app shell. Cloud status requires the central manifest connection.</p></div></article>
+          <article class="readiness-row"><span class="readiness-label">Android / iOS</span><div><strong>Use the PWA beta</strong><p>Install from a supported browser; on iPhone or iPad, use Share → Add to Home Screen. Native store packages are not included. Store signing, developer accounts, privacy disclosures, and review are separate release gates.</p></div></article>
+          <article class="readiness-row"><span class="readiness-label">Roku</span><div><strong>Developer beta source available</strong><p>Separate SceneGraph/BrightScript channel requires sideloading and physical-device acceptance tests; it is not certified or published.</p><a class="text-link" href="../roku-beta/README.md">Roku beta notes <span aria-hidden="true">↗</span></a></div></article>
+          <article class="readiness-row"><span class="readiness-label">Xbox / Sony / Xumo / Spectrum</span><div><strong>Partner approval required</strong><p>No generic package is claimed. Each target needs its own supported SDK, partner onboarding, hardware tests, and distribution approval.</p></div></article>
+          <article class="readiness-row"><span class="readiness-label">YouTube / Meta platforms</span><div><strong>Social destinations, not app stores</strong><p>This beta does not authenticate to or publish on YouTube, Facebook, Instagram, or Meta APIs.</p></div></article>
+        </div>
+        <p class="disclaimer">No listing, approval, certification, or global deployment is implied by this readiness page.</p>
+      </section>
+
+      <footer class="footer">
+        <span>INTE UNIVERSAL CLOUD · AIFMA · HUB · MECCA BANK BETA</span>
+        <a href="https://github.com/Quadrates256/INTE-UNIVERSAL-HUB">Source repository <span aria-hidden="true">↗</span></a>
+      </footer>
+    </main>
+    <noscript><p class="noscript">Enable JavaScript to read the live, canonical cloud status. The static app shell remains available.</p></noscript>
+  </body>
+</html>
