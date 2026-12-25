@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<component name="HomeScene" extends="Scene">
+    <interface>
+        <field id="deepLinkContentId" type="string" onChange="onDeepLinkChanged" />
+    </interface>
+    <script type="text/brightscript" uri="pkg:/components/HomeScene.brs" />
+    <children>
+        <Rectangle id="background" width="1280" height="720" color="0x0B1020FF" />
+        <Label
+            id="eyebrow"
+            translation="[72, 45]"
+            width="1120"
+            height="32"
+            text="INTE UNIVERSAL CLOUD  /  ROKU BETA"
+            color="0x66D9E8FF"
+            font="font:MediumSystemFont" />
+        <Label
+            id="title"
+            translation="[72, 88]"
+            width="900"
+            height="70"
+            text="Cloud status"
+            color="0xFFD700FF"
+            font="font:LargeSystemFont" />
+        <Label
+            id="fleetStatus"
+            translation="[72, 175]"
+            width="760"
+            height="58"
+            text="Connecting to control plane..."
+            color="0xFFFFFFFF"
+            font="font:MediumSystemFont" />
+        <Label
+            id="updatedAt"
+            translation="[72, 235]"
+            width="760"
+            height="36"
+            text="Status is read-only; no account or financial data is shown."
+            color="0xAEB8CCFF"
+            font="font:SmallSystemFont" />
+        <Label
+            id="routeTitle"
+            translation="[72, 292]"
+            width="720"
+            height="40"
+            text="OVERVIEW"
+            color="0xFFD700FF"
+            font="font:MediumSystemFont" />
+        <Label
+            id="routeBody"
+            translation="[72, 330]"
+            width="760"
+            height="102"
+            text="A static-first companion for the INTE Universal Hub."
+            color="0xFFFFFFFF"
+            font="font:SmallSystemFont" />
+        <Label
+            id="serviceStatus"
+            translation="[72, 442]"
+            width="760"
+            height="88"
+            text="Device telemetry: not configured&#10;Wallet node: prototype only"
+            color="0xAEB8CCFF"
+            font="font:SmallSystemFont" />
+        <ButtonGroup id="navigation" translation="[72, 555]" />
+        <Rectangle
+            id="qrPanel"
+            translation="[900, 178]"
+            width="300"
+            height="382"
+            color="0x182238FF" />
+        <Label
+            id="qrTitle"
+            translation="[925, 198]"
+            width="250"
+            height="40"
+            text="OPEN HUB ON PHONE"
+            color="0xFFD700FF"
+            font="font:SmallSystemFont" />
+        <Poster
+            id="hubQr"
+            translation="[935, 250]"
+            width="230"
+            height="230"
+            uri="pkg:/images/hub-repository-qr.png"
+            loadDisplayMode="scaleToFit" />
+        <Label
+            id="hubUrl"
+            translation="[925, 495]"
+            width="250"
+            height="55"
+            text="github.com/Quadrates256/INTE-UNIVERSAL-HUB"
+            color="0xFFFFFFFF"
+            font="font:SmallSystemFont"
+            wrap="true" />
+        <Label
+            id="footer"
+            translation="[72, 675]"
+            width="1120"
+            height="26"
+            text="BETA · READ-ONLY · STATUS COMES FROM THE CLOUD-OF-RECORD MANIFEST"
+            color="0xAEB8CCFF"
+            font="font:SmallSystemFont" />
+    </children>
+</component>
