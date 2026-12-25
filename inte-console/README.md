@@ -51,7 +51,7 @@ Blueprint only — no deployment, affiliation, or activation is verified by this
 | GitOps | Highest fit | Repository-driven control of record |
 | IaC — Terraform / OpenTofu / Pulumi | Excellent, future | Infrastructure as code lane |
 | Kubernetes + Operators | Strong | With real backends |
-| Serverless / Edge | Ideal for static + API | Cloudflare EXCLUDED — owner ban 2026-12-06; AWS Lambda@Edge / Vercel only |
+| Serverless / Edge | Ideal for static + API | Cloudflare Workers approved by owner on 2026-12-25; central manifest remains authoritative; deployment is gated |
 | Multi-Cloud / Hybrid | Future-proof | Portability lane |
 | Event-Driven | Blueprint | EventBridge / NATS / Kafka |
 | Service Mesh | Premature | Istio / Linkerd / Cilium |

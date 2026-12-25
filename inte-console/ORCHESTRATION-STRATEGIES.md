@@ -5,7 +5,7 @@
 | GitOps | Highest fit — repo as source of truth, PR review, audit trail |
 | IaC Terraform/OpenTofu/Pulumi | Excellent future — multi-region/multi-cloud |
 | Kubernetes + Operators | Strong with real backends |
-| Serverless/Edge | Ideal static + API — Cloudflare EXCLUDED per owner ban 2026-12-06; AWS Lambda@Edge / Vercel / Fastly lanes only |
+| Serverless/Edge | Ideal static + API — Cloudflare Workers approved by owner on 2026-12-25; central manifest remains authoritative and deployment is still gated |
 | Multi-Cloud/Hybrid | Future-proof |
 | Event-Driven EventBridge/NATS/Kafka | Async lanes |
 | Service Mesh Istio/Linkerd/Cilium | Premature |

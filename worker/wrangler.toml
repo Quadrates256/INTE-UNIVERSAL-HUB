@@ -1,0 +1,8 @@
+name = "inte-universal-hub-edge"
+main = "src/index.js"
+compatibility_date = "2025-12-01"
+workers_dev = true
+
+[vars]
+MANIFEST_URL = "https://raw.githubusercontent.com/Quadrates256/INTE-UNIVERSAL-CLOUD-OF-RECORD/main/CLOUD-MANIFEST.json"
+STATIC_ORIGIN = "https://quadrates256.github.io/INTE-UNIVERSAL-HUB"
