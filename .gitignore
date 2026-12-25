@@ -1,6 +1,8 @@
 workspace.xml
 junitvmwatcher*.properties
 build.properties
+__pycache__/
+*.py[cod]
 
 # generated java classes and java source files
 #   manually add any custom artifacts that can't be generated from the models
