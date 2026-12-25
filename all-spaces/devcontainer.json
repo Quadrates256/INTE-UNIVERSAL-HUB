@@ -1,0 +1,9 @@
+{
+  "name": "INTE UNIVERSAL HUB \u2014 All Spaces",
+  "image": "mcr.microsoft.com/devcontainers/universal:2",
+  "customizations": {
+    "vscode": {
+      "extensions": []
+    }
+  }
+}
