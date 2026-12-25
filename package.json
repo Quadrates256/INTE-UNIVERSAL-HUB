@@ -2,6 +2,6 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "test": "node --test worker/src/index.test.js"
+    "test": "node --test worker/src/index.test.js cloud-app/tests/*.test.js"
   }
 }

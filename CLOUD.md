@@ -21,6 +21,10 @@ The GitHub Actions workflow publishes the static Hub through GitHub Pages and de
 
 The Worker `/api/health` reports Worker and static-origin reachability. `/api/status` reads platform and prototype status from the canonical manifest. Device telemetry, radio/TV stream checks, and wallet-node status remain unconfigured until explicit endpoints and allowlists are reviewed. The owner-only pause workflow also causes the Pages deployment to publish a maintenance page; GitHub Pages' origin URL remains directly addressable, so a complete takedown of that origin still requires owner action in GitHub repository settings.
 
+## Web and mobile beta
+
+The installable Cloud PWA is in [`cloud-app/`](cloud-app/) with AIFMA and INTE UNIVERSAL HUB workspaces plus an informational, designation-only INTE MECCA BANK concept. [`platforms/README.md`](platforms/README.md) records per-platform release gates. The PWA reads status directly from the canonical manifest and caches only its static app shell. Employee W-2/I-9 packets and the large AIFMA source HTML are not bundled. The Pages entrypoint links to both the Hub and the PWA. Native store packages, social API integrations, and non-Roku console packages are not claimed; see the readiness matrix before distribution.
+
 ## Roku beta
 
 The native SceneGraph/BrightScript developer package and device acceptance plan are in [`roku-beta/`](roku-beta/). It reads only the public Cloud-of-Record manifest and includes internal Roku content-ID routes plus a QR to the Hub repository. Roku cannot use channel deep links to open arbitrary websites. The package is not Roku device-tested, certified, or published; it must be sideloaded to a personally controlled test device.
