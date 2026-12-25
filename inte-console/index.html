@@ -38,7 +38,22 @@ nav{position:sticky;bottom:0;background:rgba(11,16,32,.94);padding:12px;text-ali
       INTE-WALLET Node       PayPal / External          ICP / ckBTC
       (HiCoin / ICPL)        Processors (BYOK)          Lanes</pre>
 <p>Flow of record: designation maps feed the statement parser, which maps to clearing of record; downstream lanes are the INTE-WALLET Node (HiCoin/ICPL), PayPal / external processors (bring-your-own-keys, no keys seated), and ICP / ckBTC lanes. No clearing or transmission is verified by this diagram.</p>
-</section></main>
+</section>
+<section class="card" style="margin-top:16px" id="strategy"><h2>Strategy Table</h2><p>Blueprint only — no deployment, affiliation, or activation is verified by this table.</p>
+<table style="width:100%;border-collapse:collapse"><tr><th align="left">Strategy</th><th align="left">Fit</th><th align="left">Notes</th></tr>
+<tr><td>GitOps</td><td>Highest fit</td><td>Repository-driven control of record</td></tr>
+<tr><td>IaC — Terraform / OpenTofu / Pulumi</td><td>Excellent, future</td><td>Infrastructure as code lane</td></tr>
+<tr><td>Kubernetes + Operators</td><td>Strong</td><td>With real backends</td></tr>
+<tr><td>Serverless / Edge</td><td>Ideal for static + API</td><td>Cloudflare EXCLUDED — owner ban 2026-12-06; AWS Lambda@Edge / Vercel only</td></tr>
+<tr><td>Multi-Cloud / Hybrid</td><td>Future-proof</td><td>Portability lane</td></tr>
+<tr><td>Event-Driven</td><td>Blueprint</td><td>EventBridge / NATS / Kafka</td></tr>
+<tr><td>Service Mesh</td><td>Premature</td><td>Istio / Linkerd / Cilium</td></tr></table></section>
+<section class="card" style="margin-top:16px" id="repositories"><h2>Repositories Table</h2>
+<table style="width:100%;border-collapse:collapse"><tr><th align="left">Repository</th><th align="left">Visibility</th><th align="left">Role / Status</th></tr>
+<tr><td><a style="color:#FFD700" href="https://github.com/Quadrates256/INTE-UNIVERSAL-CLOUD-OF-RECORD">INTE-UNIVERSAL-CLOUD-OF-RECORD</a></td><td>Public</td><td>Central control plane · ACTIVE · verified</td></tr>
+<tr><td><a style="color:#FFD700" href="https://github.com/Quadrates256/INTE-UNIVERSAL-HUB">INTE-UNIVERSAL-HUB</a></td><td>Public</td><td>Core Hub · LIVE + CLOUD</td></tr>
+<tr><td>aifma-spaceforce-institution</td><td>Private</td><td>Beta + Sandbox · LIVE + CLOUD</td></tr>
+<tr><td>Meta-Muse</td><td>Public</td><td>Plug Intelligence · LIVE + CLOUD</td></tr></table></section></main>
 <footer>
 <p><strong>3QT stamp:</strong> 3QT · ALL CURRENCIES AND ALL BANKS ARE ACCEPTED — STAMPING PRODUCTS, INTERNAL AND EXTERNAL (OF RECORD).</p>
 <p>OBSOFTWARE@COPYRIGHT.ITC · Powered by OBSOFTWARE™ · 𝒪𝒸𝓉𝒶𝓋𝒾𝑜𝓊𝓈 𝐵𝓁𝒶𝒸𝓀𝓂𝑜𝓃 · Independent Owner &amp; Chief Architect · AIFMA © All Rights Reserved. OBSOFTWARE@COPYRIGHT.ITC</p>

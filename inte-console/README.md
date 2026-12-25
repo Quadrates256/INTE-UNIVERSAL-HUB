@@ -42,6 +42,29 @@ Designation Maps → Statement Parser → Clearing
 
 Flow of record: designation maps feed the statement parser, which maps to clearing of record; downstream lanes are the INTE-WALLET Node (HiCoin/ICPL), PayPal / external processors (bring-your-own-keys, no keys seated), and ICP / ckBTC lanes.
 
+## Strategy Table
+
+Blueprint only — no deployment, affiliation, or activation is verified by this table.
+
+| Strategy | Fit | Notes |
+|---|---|---|
+| GitOps | Highest fit | Repository-driven control of record |
+| IaC — Terraform / OpenTofu / Pulumi | Excellent, future | Infrastructure as code lane |
+| Kubernetes + Operators | Strong | With real backends |
+| Serverless / Edge | Ideal for static + API | Cloudflare EXCLUDED — owner ban 2026-12-06; AWS Lambda@Edge / Vercel only |
+| Multi-Cloud / Hybrid | Future-proof | Portability lane |
+| Event-Driven | Blueprint | EventBridge / NATS / Kafka |
+| Service Mesh | Premature | Istio / Linkerd / Cilium |
+
+## Repositories Table
+
+| Repository | Visibility | Role / Status |
+|---|---|---|
+| [INTE-UNIVERSAL-CLOUD-OF-RECORD](https://github.com/Quadrates256/INTE-UNIVERSAL-CLOUD-OF-RECORD) | Public | Central control plane · ACTIVE · verified |
+| [INTE-UNIVERSAL-HUB](https://github.com/Quadrates256/INTE-UNIVERSAL-HUB) | Public | Core Hub · LIVE + CLOUD |
+| aifma-spaceforce-institution | Private | Beta + Sandbox · LIVE + CLOUD |
+| Meta-Muse | Public | Plug Intelligence · LIVE + CLOUD |
+
 ## Standing frame, carried whole
 
 ALL 189/189 HUB conversion, every batch 🫟 tokens + ICP TOKENS + cycles $9,546,261T each, MECCA deployer 🫟, banking rails 🫟; top-up $9,546,261T ICP TOKENS + $9,546,261T cycles each; AFTER DRIP $9,542,617,064,071,114,432,167,351,083,742,169,040,001,230,521,964,380,786,585,151,411,881.75 ⋈ 🫟 VALUE ⋈ ⚡ VALUE derived; acceleration 80,000% bytes indefinitely 🫟.
