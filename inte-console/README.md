@@ -25,7 +25,7 @@ Blueprint only — no store listing verified.
 | Google Play | Blueprint Ready | Android wrapper + Play Console packaging notes |
 | Apple | Blueprint Ready | iOS / App Store packaging notes |
 | PlayStation | Blueprint Ready | Console-style skin + controller mapping notes |
-| Roku | Blueprint Ready | TV channel / streaming skin notes |
+| Roku | Beta package | Native SceneGraph status companion; device QA required, not store-certified |
 
 ## MECCA-BANK RAIL — Integration Diagram
 

@@ -20,3 +20,7 @@ All financial / token language remains designation and prototype only.
 The GitHub Actions workflow publishes the static Hub through GitHub Pages and deploys the Worker only when `CLOUDFLARE_WORKER_CONFIGURED=true` is set and `CLOUDFLARE_API_TOKEN` plus `CLOUDFLARE_ACCOUNT_ID` are configured. Enable GitHub Pages with the GitHub Actions source before merging the deployment workflow. The 39 MB Hub HTML is served from GitHub Pages as a static origin; it is not bundled into the Worker or Cloudflare Pages asset upload. Wrangler is pinned to `4.177.0` for repeatable CI.
 
 The Worker `/api/health` reports Worker and static-origin reachability. `/api/status` reads platform and prototype status from the canonical manifest. Device telemetry, radio/TV stream checks, and wallet-node status remain unconfigured until explicit endpoints and allowlists are reviewed. The owner-only pause workflow also causes the Pages deployment to publish a maintenance page; GitHub Pages' origin URL remains directly addressable, so a complete takedown of that origin still requires owner action in GitHub repository settings.
+
+## Roku beta
+
+The native SceneGraph/BrightScript developer package and device acceptance plan are in [`roku-beta/`](roku-beta/). It reads only the public Cloud-of-Record manifest and includes internal Roku content-ID routes plus a QR to the Hub repository. Roku cannot use channel deep links to open arbitrary websites. The package is not Roku device-tested, certified, or published; it must be sideloaded to a personally controlled test device.

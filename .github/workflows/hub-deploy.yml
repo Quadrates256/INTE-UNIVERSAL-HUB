@@ -27,6 +27,7 @@ jobs:
         run: |
           node --test worker/src/index.test.js
           python -m unittest discover -s scripts/tests -v
+          python -m unittest discover -s roku-beta/tests -v
 
   pages:
     needs: test
