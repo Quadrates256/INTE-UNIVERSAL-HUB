@@ -15,6 +15,18 @@ Gold #FFD700 on galactic deep-space #0B1020. Open `index.html` in any browser; n
 7. **All Spaces** — all-spaces constellation.
 8. **Launch** — launched developer app, 2026-12-25.
 
+## Platforms Table
+
+Blueprint only — no store listing verified.
+
+| Platform | Status | Notes |
+|---|---|---|
+| Web / ICP | PRIMARY TARGET | Canister-ready dashboard + node patterns prepared |
+| Google Play | Blueprint Ready | Android wrapper + Play Console packaging notes |
+| Apple | Blueprint Ready | iOS / App Store packaging notes |
+| PlayStation | Blueprint Ready | Console-style skin + controller mapping notes |
+| Roku | Blueprint Ready | TV channel / streaming skin notes |
+
 ## MECCA-BANK RAIL — Integration Diagram
 
 Designation map only — no keys, clearing, settlement, or transmission is verified. Balances: —
