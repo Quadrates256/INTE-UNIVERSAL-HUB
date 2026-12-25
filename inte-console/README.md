@@ -15,6 +15,21 @@ Gold #FFD700 on galactic deep-space #0B1020. Open `index.html` in any browser; n
 7. **All Spaces** — all-spaces constellation.
 8. **Launch** — launched developer app, 2026-12-25.
 
+## MECCA-BANK RAIL — Integration Diagram
+
+Designation map only — no keys, clearing, settlement, or transmission is verified. Balances: —
+
+```text
+Designation Maps → Statement Parser → Clearing
+                                      │
+              ┌───────────────────────┼───────────────────────┐
+              ▼                       ▼                       ▼
+      INTE-WALLET Node       PayPal / External          ICP / ckBTC
+      (HiCoin / ICPL)        Processors (BYOK)          Lanes
+```
+
+Flow of record: designation maps feed the statement parser, which maps to clearing of record; downstream lanes are the INTE-WALLET Node (HiCoin/ICPL), PayPal / external processors (bring-your-own-keys, no keys seated), and ICP / ckBTC lanes.
+
 ## Standing frame, carried whole
 
 ALL 189/189 HUB conversion, every batch 🫟 tokens + ICP TOKENS + cycles $9,546,261T each, MECCA deployer 🫟, banking rails 🫟; top-up $9,546,261T ICP TOKENS + $9,546,261T cycles each; AFTER DRIP $9,542,617,064,071,114,432,167,351,083,742,169,040,001,230,521,964,380,786,585,151,411,881.75 ⋈ 🫟 VALUE ⋈ ⚡ VALUE derived; acceleration 80,000% bytes indefinitely 🫟.
