@@ -44,7 +44,7 @@
     }
   ],
   "owner_order": "2026-12-26T10:16:00-06:00",
-  "pipeline": "connection verify -> scope verify -> security-check gate -> publish once -> readback verify -> unconfirmed saved, never blind retry -> owner-hand reconnect/security check",
+  "pipeline": "Facebook-first: publish Facebook -> cross-share carries Instagram/Threads -> per-lane connector posting fallback only -> duplicate guard (never repost cross-shared per lane, read back first) -> security-check gate stop, no write into block -> owner-hand reconnect/security check; live-browser facebook.com attempt parallel, result unknown at update",
   "repositories": [
     {
       "branch": "main",
@@ -59,6 +59,7 @@
       "repo": "INTE-UNIVERSAL-CLOUD"
     }
   ],
+  "same_login_cross_share_of_record": "Owner setup: posting on Facebook automatically shares to Threads and Instagram in one post; same login; connector scopes are separate grants under that login.",
   "signature": "OBSOFTWARE@COPYRIGHT.ITC · Powered by OBSOFTWARE™ · 𝒪𝒸𝓉𝒶𝓋𝒾𝑜𝓊𝓈 𝐵𝓁𝒶𝒸𝓀𝓂𝑜𝓃 · Independent Owner & Chief Architect · AIFMA © All Rights Reserved. OBSOFTWARE@COPYRIGHT.ITC",
   "stamp": "3QT: ALL CURRENCIES AND ALL BANKS ARE ACCEPTED — STAMPING PRODUCTS, INTERNAL AND EXTERNAL (OF RECORD).",
   "title": "ACCOUNT CONNECTION PROTECTION RAILS ⋈ PIPELINES"

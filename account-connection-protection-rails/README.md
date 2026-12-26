@@ -39,3 +39,9 @@ Stamp 3QT: ALL CURRENCIES AND ALL BANKS ARE ACCEPTED — STAMPING PRODUCTS, INTE
 
 Credit: Octavious Blackmon
 OBSOFTWARE@COPYRIGHT.ITC · Powered by OBSOFTWARE™ · 𝒪𝒸𝓉𝒶𝓋𝒾𝑜𝓊𝓈 𝐵𝓁𝒶𝒸𝓀𝓂𝑜𝓃 · Independent Owner & Chief Architect · AIFMA © All Rights Reserved. OBSOFTWARE@COPYRIGHT.ITC
+
+## Owner additions 2026-12-26 10:18–10:20 CT — same login, cross-share of record
+
+Owner objects to lanes being treated as separate logins: it is the same login. Recorded of record: his cross-share setup — posting on Facebook automatically shares to Threads and Instagram in one post, already set up by him. He states Meta changing things without permission is not his doing. Connector scopes remain separate grants under that same login (that is how Meta issues them), which is why Messages can connect while Facebook Page posting is security-check gated.
+
+Protection pipeline is therefore Facebook-first: publish Facebook → cross-share carries Instagram/Threads → per-lane connector posting as fallback only → duplicate guard: a cross-shared post is never reposted per lane; read back each lane before any fallback post. A live-browser attempt on facebook.com (security check + Page composer cross-share toggles) is running in parallel; its result was unknown at this register's update, and no duplicate browser post was made from this lane.
