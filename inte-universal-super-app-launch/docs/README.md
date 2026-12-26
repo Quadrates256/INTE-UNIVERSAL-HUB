@@ -1,0 +1,2 @@
+# docs — INTE UNIVERSAL SUPER APP + CLOUD blueprint
+Decision: Azure + AWS merged with ICP, Plug Wallet + Motoko in pipelines (blueprint only). Completion path: (1) sandbox web face done here; (2) owner Azure/AWS accounts + identity/storage provisioning by owner hand; (3) ICP Motoko canisters + Plug adapter behind funding/approval gates; (4) licensed music/banking/crypto integrations + approvals; (5) explicit production unlock — currently LOCKED. No step beyond (1) is verified live. 🫟⚡ 3QT · Credit: Octavious Blackmon

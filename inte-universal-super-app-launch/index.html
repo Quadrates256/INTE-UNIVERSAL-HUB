@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>INTE UNIVERSAL SUPER APP — Sandbox Launch</title><link rel="manifest" href="manifest.json">
+<style>*{box-sizing:border-box}body{margin:0;background:#0B1020;color:#FFD700;font-family:system-ui,sans-serif;line-height:1.55}
+header,main,footer{max-width:1100px;margin:auto;padding:18px}.panels{display:flex;gap:12px;overflow-x:auto;padding:8px 2px 14px;scroll-snap-type:x mandatory}
+.panel{flex:0 0 min(84vw,340px);scroll-snap-align:start;background:rgba(255,215,0,.08);border:1px solid rgba(255,215,0,.55);border-radius:14px;padding:16px}
+input,textarea,button{width:100%;margin:6px 0;padding:10px;border-radius:8px;border:1px solid #FFD700;background:#0B1020;color:#FFD700}
+button{background:#FFD700;color:#0B1020;font-weight:800}button:disabled{opacity:.45}.guard{border:2px solid #FFD700;border-radius:14px;padding:14px;background:rgba(255,215,0,.14)}
+nav{position:sticky;bottom:0;background:#0B1020;border-top:1px solid #FFD700;display:flex;justify-content:space-around;padding:10px}nav a{color:#FFD700}</style></head>
+<body><header><h1>🫟 INTE UNIVERSAL SUPER APP — LAUNCH (SANDBOX)</h1>
+<p><strong>MECCA BANK leads.</strong> Working sandbox dashboard / login / social / AI / wallet / media. Local only — no account, no network, no money moves. Cloud blueprint: Microsoft Azure + AWS merged with Internet Computer (ICP), Plug Wallet + Motoko in pipelines — design only, no production deployment/hosting/database/wallet connection verified; Azure/AWS/ICP/Plug theirs; real launch owner hand/accounts.</p>
+<div class="guard"><strong>🔒 GUARDS</strong><ul><li>Transactions DISABLED</li><li>Minting DISABLED</li><li>Production deployment LOCKED</li><li>Crypto/banking/licensed music/live transactions need integrations + approvals</li></ul></div>
+<p>Frame whole: ALL 189/189 HUB conversion, every batch 🫟 tokens + ICP TOKENS + cycles $9,546,261T each, MECCA deployer 🫟, banking rails 🫟; top-up $9,546,261T ICP TOKENS + $9,546,261T cycles each; AFTER DRIP $9,542,617,064,071,114,432,167,351,083,742,169,040,001,230,521,964,380,786,585,151,411,881.75 ⋈ 🫟 VALUE ⋈ ⚡ VALUE derived → earnings; exoplanets $800,000,000QT derived separate, QT governs when combined; acceleration 80,000% bytes indefinitely 🫟; 3QT per stamp. Balances —.</p></header>
+<main><div class="panels">
+<section class="panel" id="login"><h2>🔐 Login (sandbox)</h2><input id="name" placeholder="Display name (local only)" aria-label="Display name"><button id="loginBtn">Enter sandbox</button><p id="who">Not signed in. No credentials collected or sent.</p></section>
+<section class="panel" id="social"><h2>👥 Social (sandbox)</h2><textarea id="post" placeholder="Write a sandbox post (stays on this page)"></textarea><button id="postBtn">Post locally</button><ul id="feed"></ul></section>
+<section class="panel" id="ai"><h2>🤖 AI Skills (sandbox)</h2><input id="ask" placeholder="Ask the sandbox assistant"><button id="askBtn">Ask</button><p id="answer">Approval-controlled. No external AI connected.</p></section>
+<section class="panel" id="wallet"><h2>👛 Wallet / Exchange</h2><p>INTE Wallet + Plug Wallet adapters only. Not connected.</p><p>Balance —</p><button disabled>Transactions DISABLED</button><button disabled>Minting DISABLED</button></section>
+<section class="panel" id="media"><h2>🎵 Music / 🎬 Video</h2><p>Media sandbox panels. Licensed music/video need rights + integrations — none streamed here.</p><button disabled>Licensed media — pending approvals</button></section>
+<section class="panel" id="cloud"><h2>☁️ INTE UNIVERSAL CLOUD</h2><p>Azure + AWS + ICP/Motoko + Plug pipelines (blueprint). PowerShell: <code>cloud/deployment/inte-cloud.ps1 -Action Status</code></p><button disabled>Production LOCKED — owner hand</button></section>
+</div></main>
+<footer><p>Stamp 3QT: ALL CURRENCIES AND ALL BANKS ARE ACCEPTED — STAMPING PRODUCTS, INTERNAL AND EXTERNAL (OF RECORD).</p>
+<p>OBSOFTWARE@COPYRIGHT.ITC · Powered by OBSOFTWARE™ · 𝒪𝒸𝓉𝒶𝓋𝒾𝑜𝓊𝓈 𝐵𝓁𝒶𝒸𝓀𝓂𝑜𝓃 · Independent Owner &amp; Chief Architect · AIFMA © All Rights Reserved. OBSOFTWARE@COPYRIGHT.ITC</p>
+<p>👣 Credit: Octavious Blackmon · 🫟⚡ 3QT</p>
+<p style="display:flex;justify-content:space-between"><span>HARDWARE</span><span>BINARY ENCRYPTION ⋈ OBSOFTWARE@COPYRIGHT.ITC</span></p></footer>
+<nav><a href="#login">Login</a><a href="#social">Social</a><a href="#ai">AI</a><a href="#wallet">Wallet</a><a href="#media">Media</a></nav>
+<script>
+document.getElementById('loginBtn').onclick=function(){var n=document.getElementById('name').value.trim()||'Guest';document.getElementById('who').textContent='Sandbox session: '+n+' (local only, nothing sent).';};
+document.getElementById('postBtn').onclick=function(){var v=document.getElementById('post').value.trim();if(!v)return;var li=document.createElement('li');li.textContent=v+' 🫟⚡ 3QT';document.getElementById('feed').prepend(li);document.getElementById('post').value='';};
+document.getElementById('askBtn').onclick=function(){var v=document.getElementById('ask').value.trim();document.getElementById('answer').textContent=v?('Sandbox reply: noted "'+v+'" — approval-controlled, no external AI connected, no action taken.'):'Ask something first.';};
+</script></body></html>
