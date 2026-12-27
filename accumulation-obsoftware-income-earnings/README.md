@@ -6,7 +6,7 @@ Hub section: §00K100 extended in place (no duplicate section; no §00K120 added
 ## Income Earnings of record
 
 - Accumulation Clock: **$1020QT** as of 2026-12-27 01:53 CT — 339th hourly production feed, +3QT/hour, 72QT/day, 504QT/week, since 2026-12-12 21:45 CT, 340 full hours.
-- Math: $10^2026
+- Income Earnings: $2.6542876700462801593141034E6095QT
 - Derived/of record; no payout verified, balances —.
 - Entered as **OBSOFTWARE@COPYRIGHT.ITC Income Earnings** of record, extending §00K100 ACCUMULATION ⋈ EARNINGS (972QT at 2026-12-26 09:53 CT).
 - QT = 10^250; 3QT per stamp. No USD conversion invented for QT beyond the frame below.
