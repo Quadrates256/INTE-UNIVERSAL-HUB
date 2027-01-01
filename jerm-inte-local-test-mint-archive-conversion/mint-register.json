@@ -1,0 +1,25 @@
+{
+  "lane": "JERM-INTE local test mint + archive conversion of record",
+  "date": "2026-12-31",
+  "archive_tokens_T": 8546761,
+  "archive_tokens": "8546761000000000000",
+  "local_scaling": "1 test token = 100000000 archive tokens",
+  "local_mint_base_units_each": "8546761000000000000",
+  "local_mint_tokens_each": "85467610000.00000000",
+  "local_total_supply_base_units_each": "8546761000100000000",
+  "mint_block_each": 1,
+  "local_canisters": {
+    "jerm_ledger": "4caro-hl777-77775-aaaba-cai",
+    "inte_ledger": "4fbx2-kt777-77775-aaabq-cai"
+  },
+  "ledger_u64_max_base_units": "18446744073709551615",
+  "conversion_of_record": {
+    "icp_tokens": "8546761T",
+    "cycles": "8546761T",
+    "plus_icp_tokens": 500,
+    "plus_cycles": "500QT"
+  },
+  "mainnet_deployed": false,
+  "mainnet_minted": false,
+  "balances": null
+}

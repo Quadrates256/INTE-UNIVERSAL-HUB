@@ -1,0 +1,5 @@
+MAINNET MINT - PREPARED TO FINAL TAP (owner hand, do not run from office)
+1. Rescale jerm/inte init args to u64-representable supply; confirm fee.
+2. Fund mecca-deployer ICP -> convert cycles (~5T planned); verify icp cycles balance -n ic.
+3. cd ~/workspace/icp-tokens && icp deploy -e ic --identity mecca-deployer --identity-password-file ~/.config/icp-identity/pw
+4. Verify icrc1_total_supply / icrc1_balance_of on both ledgers; record canister IDs.
